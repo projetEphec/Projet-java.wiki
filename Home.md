@@ -2,10 +2,12 @@
                                            PROJET DE DÉVELOPPEMENT INFORMATIQUE 2Tl1
 
 
-                                                  PARTICIPANTS :
+                                        **THEME : JEUX DE DAME**
 
-                                                - Joel YEPGANG
-                                                - Nadia MBARUSHIMANA
+                         Groupe 32:
+                             
+                              - Nadia MBARUSHIMANA
+                              - Joel YEPGANG
 
 
 
