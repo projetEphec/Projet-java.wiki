@@ -1,8 +1,9 @@
 
-                                           PROJET DE DÉVELOPPEMENT INFORMATIQUE 2Tl1
+                                   PROJET DE DÉVELOPPEMENT INFORMATIQUE 2Tl1
 
 
-                                        **THEME : JEUX DE DAME**
+                                       *** THEME : JEUX DE DAME 
+
 
                          Groupe 32:
                              
