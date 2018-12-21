@@ -104,6 +104,6 @@ Nous avons eu des soucis d’implémentation des méthodes nous permettant de g�
                                              VI-  CONCLUSION
 
 
-Ce projet s’est révélé très enrichissant dans la mesure où il a consisté en une approche concrète du métier d’informaticien. En la prise d’initiative, le respect des délais fût quelque chose de très important et le travail en équipe  un des points remarquables.Il s'agissait pour nous de révéler un défis.
+Ce projet s’est révélé très enrichissant dans la mesure où il a consisté en une approche concrète du métier d’informaticien. En la prise d’initiative, le respect des délais fût quelque chose de très important et le travail en équipe  un des points remarquables.Il s'agissait pour nous de relever un défis personne.
 De plus, il nous a permis d’appliquer les connaissances apprises au cours de nos différents travaux pratiques en classe et du cours théoriques inginious.
 
