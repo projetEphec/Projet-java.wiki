@@ -98,17 +98,7 @@ Il arrive que les 2 joueurs n’arrivent pas à prendre tous les pions adverses.
                                         V-	Difficultés rencontrées
 
 Modèle :
-•	Boucles While tournant à l’infini. Lorsqu’un joueur pioche une carte, alors qu’il n’en a plus dans son Deck, la boucle cherche infiniment une carte sans s’arrêter.
-•	Static – La plupart des objets créés ne fonctionnent qu’en étant Statiques.
-•	Bug résolu - Les joueurs utilisaient le même Deck, lorsqu’un joueur posait une carte, l’autre joueur la posait automatiquement. Résolu en dédoublant les Deck, 2 fois plus d’objets créés. 
-•	Bug résolu - Cast d’une méthode sur un mauvais type de carte, résolu en posant des conditions juste avant de Cast, pour être sûr qu’il n’y a pas d’exceptions.
-•	Les autres bugs du modèle sont mineurs et la plupart ont été résolus.
-Vue Console :
-•	Mauvaises informations dans la console, juste à cause de System.out mal placé.
-•	Aucunes difficultés en plus.
-Vue GUI :
-•	Problèmes d’update de la GUI. Résolu en exécutant ça manuellement, à chaque action utilisateur.
-
+Nous avons eu des soucis d’implémentation des méthodes nous permettant de gérer tout ce qui étaient méthodes gagner et le fait qu'un joueur pouvaient prendre deux pions.
 
 
                                              VI-  CONCLUSION
