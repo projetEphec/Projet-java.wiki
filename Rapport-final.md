@@ -1,24 +1,31 @@
                                         Introduction
 
 Dans le cadre notre apprentissage au cours de développement informatique avancé, il nous a été demandé de réaliser un projet au choix (application ou jeux) selon un canevas défini par nos enseignants respectant des consignes et des contraintes.
-Commencé le 26 octobre 2016 avec deux membres Joël Yepgang,Nadia Mbarushimana sous l’encadrement de Arnaud Dewulf.
-Nous avons opté pour la création d’un jeu très connu et apprécié par toutes les générations. Le jeu de dame se joue au maximum  avec 2 joueurs à l’aide d’un damier composé de 100 cases.
+Commencé le 26 octobre 2018 avec deux membres Joël Yepgang,Nadia Mbarushimana sous l’encadrement de Arnaud Dewulf.
+Nous avons opté pour la création d’un jeu très connu et apprécié par toutes les générations : Le jeux de Dame. 
+Il se joue au maximum  avec 2 joueurs à l’aide d’un damier composé de 100 cases.
+
 
                                       I-	Etapes de réalisations 
 Les étapes ci dessous  décrivent la procédure suivie tout le long de notre projet.
 * Choix de groupe
 * Pour diversifier notre travail de groupe , nous avons opté au début du projet de travailler d'une manière autonome.  
 * Création d’un bureau de collaboration (github)
+
+                        https://github.com/projetEphec/Projet-java/wiki
+
 Dans le souci d’interagir et de mieux collaborer, nous avons opté de le faire sur  la plateforme Github en créant un lien qui comportait deux branches (Joël, Nadia) et une branche master accessible par tous.
      
 * Cahier de charge 
  A ce niveau, nous avons élaboré le contexte et la définition du problème, l’objectif à atteindre, le descriptif 
 * 	Répartition des tâches
  Chaque membre s’est vu attribué une tâche précise et éventuellement à travers de multiples rencontres pour faire une mise en commun, nous avons apporté des modifications spécifiques sur chaque travail.
-Ceci dans  le but d’avoir une visibilité plus claire du projet et ainsi maitriser notre état d’avancement.
-Comme tâche réalisées nous avons établi le diagramme UML, le squelette de nos différentes classes,, des tests unitaires et procéder au développement du jeu.                                             
+Ceci dans  le but d’avoir une visibilité plus claire du projet et ainsi maîtriser notre état d’avancement.
+Comme tâche réalisées nous avons établi le diagramme UML, le squelette de nos différentes classes,, des tests unitaires et procéder au développement du jeu.    
+                                         
                            II-	Diagramme UML
- lien
+
+               https://github.com/projetEphec/Projet-java/wiki/Diagramme-UML
 
 
                      Description du Diagramme UML
@@ -28,7 +35,6 @@ Comme tâche réalisées nous avons établi le diagramme UML, le squelette de no
 * Classe Plateau sur lequel le jeux s'effectue et contient les cases de différentes couleurs.	
 * Classe Case  qui nécessite les coordonnées,les dimensions, l'orientation géographique
 * Classe Coordonnée associé à la classe Case qui  initialise la liste des coordonnées x, y 
-
 * Classe Piece  abstraite  ayant des classes filles qui contient la couleur de la pièce, le propriétaire de la pièce ,et la position de la pièce dans la case .	
 * Classe Pion  qui hérite de la classe Piece 
 * Classe Dame qui hérite de la classe Piece 
@@ -38,7 +44,7 @@ Comme tâche réalisées nous avons établi le diagramme UML, le squelette de no
 
                                     III-	Description fonctionnelle et Modèle view
 
-                                           1- Interface jeux
+                                           1- Interface du jeux
  
 ![](https://github.com/projetEphec1/projet-java/blob/joel/fig4.png)
 
