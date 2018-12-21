@@ -1,19 +1,19 @@
-Pour jouer au jeu de dames, il vous faut :
-Un damier composé de 100 cases (10 sur 10)
-2 x 20 pions de couleurs noirs et blancs
+Pour jouer au jeu de dame, il vous faut :
+initialiser le damier composé de 100 cases (10 sur 10)
+2 x 20 pions de couleurs rouges et bleu
 ***
-Commencer une partie de jeu de dames :
-Tout d’abord, le damier doit être orienté de façon à ce que chaque joueur ait en première case en bas à gauche une case foncée. Les 2 joueurs (A et B) placent ensuite leurs pions sur leurs 4 premiers rangs respectifs mais uniquement sur les cases foncées.
-***
-Le joueur ayant les pions de couleur claire commence alors la partie.
+pour Commencer une partie de jeu de dame :
+ Les 2 joueurs (A et B) sont créer et les  pions sont placés sur leurs 4 premiers rangs respectifs mais uniquement sur les cases foncées.
+Le joueur ayant les pions de couleur bleu commence alors la partie.
 
 Les possibilités de déplacements et d’attaques du jeu de dames :
+
 Un pion se déplace uniquement vers l’avant, en diagonale et d’une rangée à l’autre. Si bien que les pions seront durant toute la partie du jeu sur les cases foncées.
 Pour prendre un pion à son adversaire, le pion du joueur A doit passer par dessus le pion du joueur B seulement si celui-ci est diagonalement collé en sachant qu’il est obligatoire que la case derrière soit libre. Si c’est le cas, le joueur A enlève du damier le pion adverse.
-Bien qu’il soit impossible de reculer au jeu de dames, cela se fait lors d’une attaque mais bien évidemment toujours en diagonale et avec une case libre derrière.
 ***
 Attention ! Une prise de pion est obligatoire !
 
+***
 Il est également possible de prendre plusieurs pions d’un seul coup. Pour cela, Il vous suffit à chaque fois d’avoir une case de libre derrière et d’être collé diagonalement à un pion adverse après chaque saut.
 ***
 Comment obtenir une dame :
