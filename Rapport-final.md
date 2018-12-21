@@ -23,8 +23,8 @@ Comme tâche réalisées nous avons établi le diagramme UML, le squelette de no
 
                      Description du Diagramme UML
 
-*Classe Partie  qui contient l'identifiant de chaque joueur et les différents joueurs ainsi que le plateau.
-*Classe Joueur qui contient le nom, prénom de chaque joueur, la liste des pièces , la liste des pièces prise ,... 
+* Classe Partie  qui contient l'identifiant de chaque joueur et les différents joueurs ainsi que le plateau.
+* Classe Joueur qui contient le nom, prénom de chaque joueur, la liste des pièces , la liste des pièces prise ,... 
 * Classe Plateau sur lequel le jeux s'effectue et contient les cases de différentes couleurs.	
 * Classe Case  qui nécessite les coordonnées,les dimensions, l'orientation géographique
 * Classe Coordonnée associé à la classe Case qui  initialise la liste des coordonnées x, y 
