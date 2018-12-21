@@ -6,7 +6,7 @@ pour Commencer une partie de jeu de dame :
  Les 2 joueurs (A et B) sont créer et les  pions sont placés sur leurs 4 premiers rangs respectifs mais uniquement sur les cases foncées.
 Le joueur ayant les pions de couleur bleu commence alors la partie.
 
-Les possibilités de déplacements et d’attaques du jeu de dames :
+Les possibilités de déplacements et d’attaques du jeu de dame :
 
 Un pion se déplace uniquement vers l’avant, en diagonale et d’une rangée à l’autre. Si bien que les pions seront durant toute la partie du jeu sur les cases foncées.
 Pour prendre un pion à son adversaire, le pion du joueur A doit passer par dessus le pion du joueur B seulement si celui-ci est diagonalement collé en sachant qu’il est obligatoire que la case derrière soit libre. Si c’est le cas, le joueur A enlève du damier le pion adverse.
