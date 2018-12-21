@@ -1,36 +1,38 @@
                                         Introduction
 
 Dans le cadre notre apprentissage au cours de développement informatique avancé, il nous a été demandé de réaliser un projet au choix (application ou jeux) selon un canevas défini par nos enseignants respectant des consignes et des contraintes.
-Commencé le 19 octobre 2016 avec trois membres Joël Yepgang, Florian Neusy, Nadia Mbarushimana sous l’encadrement de virginie Van den Schrieck.
-Nous avons opté pour la création d’un jeu de carte qui avec le temps est devenu très populaire. Il s’agit de Magic : l'assemblée (Magic: The Gathering en anglais) qui est un jeu de cartes à jouer et à collectionner créé par Richard Garfield en 1993.  Nous l’avons adapté  sous la forme java.
+Commencé le 26 octobre 2016 avec deux membres Joël Yepgang,Nadia Mbarushimana sous l’encadrement de Arnaud Dewulf.
+Nous avons opté pour la création d’un jeu très connu et apprécié par toutes les générations. Le jeu de dame se joue au maximum  avec 2 joueurs à l’aide d’un damier composé de 100 cases.
 
                                       I-	Etapes de réalisations 
 Les étapes ci dessous  décrivent la procédure suivie tout le long de notre projet.
 * 	Choix de groupe
-* Pour diversifier notre travail et surtout initier une collaboration avec un autre groupe, nous avons sollicité  la  participation   un autre membre. 
+* Pour diversifier notre travail de groupe , nous avons opté au début du projet de travailler d'une manière autonome.  
 * 	Création d’un bureau de collaboration (github)
-Dans le souci d’interagir et de mieux collaborer, nous avons opté de le faire sur github en créant un lien qui comportait trois autres branches (Joël, Nadia, Florian) et une branche master accessible par tous.
+Dans le souci d’interagir et de mieux collaborer, nous avons opté de le faire sur  la plateforme Github en créant un lien qui comportait deux branches (Joël, Nadia) et une branche master accessible par tous.
      https://github.com/projetEphec1/projet-java
 * Cahier de charge 
  A ce niveau, nous avons élaboré le contexte et la définition du problème, l’objectif à atteindre, le descriptif 
 * 	Répartition des tâches
- Chaque membre s’est vu attribué une tâche précise et éventuellement à travers de multiples réunions organisées, nous avons apporté des modifications spécifiques sur chaque travail.
-Ceci dans  le but d’avoir une visibilité plus claire de la chose et ainsi maitriser notre état d’avancement.
-Comme tâche réalisées nous avons établi le diagramme UML, le squelette de nos différentes classes et procéder au développement du jeu. Ceci dit Florian a été d’un grand apport en ce qui concerne la partie MVC.
+ Chaque membre s’est vu attribué une tâche précise et éventuellement à travers de multiples rencontres pour faire une mise en commun, nous avons apporté des modifications spécifiques sur chaque travail.
+Ceci dans  le but d’avoir une visibilité plus claire du projet et ainsi maitriser notre état d’avancement.
+Comme tâche réalisées nous avons établi le diagramme UML, le squelette de nos différentes classes,, des tests unitaires et procéder au développement du jeu.                                             
+                           II-	Diagramme UML
+ lien
 
-                                             II-	Diagramme UML
-
- ![](https://github.com/projetEphec1/projet-java/blob/joel/fig1.png)
 
                      Description du Diagramme UML
 
-* 	Classe carte contient le nom, le cout, la rareté et l’état de chaque carte (5 états), si elle peut frapper et le type de carte.
-* 	Classe Créature contient le nombre de vie de chaque créature, la force, identité de la carte et le type de créature
-* 	Classe Sorts qui étend la classe carte contient les couleurs, les effets de chaque carte ainsi que le type 
-* 	Classe ressource étend de la classe carte contient les effets, la vie
-* 	Classe Pouvoirs contient le nom, le cout et la description de l’effet 
-* 	Classe Plateau contient le nombre de créature et enjeu
-* 	Classe Jeu contient nombre de créature, nombre de créature max
+*Classe Partie  qui contient l'identifiant de chaque joueur et les différents joueurs ainsi que le plateau.
+*Classe Joueur qui contient le nom, prénom de chaque joueur, la liste des pièces , la liste des pièces prise ,... 
+* Classe Plateau sur lequel le jeux s'effectue et contient les cases de différentes couleurs.	
+* Classe Case  qui nécessite les coordonnées,les dimensions, l'orientation géographique
+* Classe Coordonnée associé à la classe Case qui  initialise la liste des coordonnées x, y 
+
+* Classe Piece  abstraite  ayant des classes filles qui contient la couleur de la pièce, le propriétaire de la pièce ,et la position de la pièce dans la case .	
+* Classe Pion  qui hérite de la classe Piece 
+* Classe Dame qui hérite de la classe Piece 
+* Interface Bouge qui est implémenté dans la classe Pièce .
 
 
 
