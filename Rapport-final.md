@@ -6,9 +6,9 @@ Nous avons opté pour la création d’un jeu très connu et apprécié par tout
 
                                       I-	Etapes de réalisations 
 Les étapes ci dessous  décrivent la procédure suivie tout le long de notre projet.
-* 	Choix de groupe
+* Choix de groupe
 * Pour diversifier notre travail de groupe , nous avons opté au début du projet de travailler d'une manière autonome.  
-* 	Création d’un bureau de collaboration (github)
+* Création d’un bureau de collaboration (github)
 Dans le souci d’interagir et de mieux collaborer, nous avons opté de le faire sur  la plateforme Github en créant un lien qui comportait deux branches (Joël, Nadia) et une branche master accessible par tous.
      
 * Cahier de charge 
