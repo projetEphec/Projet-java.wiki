@@ -16,7 +16,7 @@ Les étapes ci dessous  décrivent la procédure suivie tout le long de notre pr
 
 Dans le souci d’interagir et de mieux collaborer, nous avons opté de le faire sur  la plateforme Github en créant un lien qui comportait deux branches (Joël, Nadia) et une branche master accessible par tous.
      
-* Cahier de charge 
+*       Cahier de charge 
  A ce niveau, nous avons élaboré le contexte et la définition du problème, l’objectif à atteindre, le descriptif 
 * 	Répartition des tâches
  Chaque membre s’est vu attribué une tâche précise et éventuellement à travers de multiples rencontres pour faire une mise en commun, nous avons apporté des modifications spécifiques sur chaque travail.
@@ -97,15 +97,13 @@ Il arrive que les 2 joueurs n’arrivent pas à prendre tous les pions adverses.
 
                                         V-	Difficultés rencontrées
 
-Modèle :
 Nous avons eu des soucis d’implémentation des méthodes nous permettant de gérer tout ce qui étaient méthodes gagner et le fait qu'un joueur pouvaient prendre deux pions.
+
 
 
                                              VI-  CONCLUSION
 
-	
 
-
-Ce projet s’est révélé très enrichissant dans la mesure où il a consisté en une approche concrète du métier d’informaticien. En la prise d’initiative, le respect des délais et le travail en équipe a été un des points très remarquables ce qui sont des aspects essentiels de notre futur métier.
+Ce projet s’est révélé très enrichissant dans la mesure où il a consisté en une approche concrète du métier d’informaticien. En la prise d’initiative, le respect des délais fût quelque chose de très important et le travail en équipe  un des points remarquables.Il s'agissait pour nous de révéler un défis.
 De plus, il nous a permis d’appliquer les connaissances apprises au cours de nos différents travaux pratiques en classe et du cours théoriques inginious.
-Cependant malgré les difficultés rencontres nous restons sereins et prêt à apprendre d’avantage. 
+
