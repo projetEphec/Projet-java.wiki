@@ -26,11 +26,10 @@ Comme tâche réalisées nous avons établi le diagramme UML, le squelette de no
                                          
                               II-	Diagramme UML
 
-            ![](https://github.com/projetEphec/Projet-java/blob/master/UML-final.jpg) 
-
 
                      Description du Diagramme UML
 
+  ![](https://github.com/projetEphec/Projet-java/blob/master/UML-final.jpg) 
 * Classe Partie  qui contient l'identifiant de chaque joueur et les différents joueurs ainsi que le plateau.
 * Classe Joueur qui contient le nom, prénom de chaque joueur, la liste des pièces , la liste des pièces prise ,... 
 * Classe Plateau sur lequel le jeux s'effectue et contient les cases de différentes couleurs.	
