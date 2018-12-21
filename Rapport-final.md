@@ -38,40 +38,7 @@ Comme tâche réalisées nous avons établi le diagramme UML, le squelette de no
 
                                     III-	Description fonctionnelle et Modèle view
 
-                      1-	Interface de configuration
-
-![](https://github.com/projetEphec1/projet-java/blob/joel/fig2.png)
- 
-* 	Noms des Joueurs : Indiquez le nom du Joueur 1 et du Joueur 2
-* Mana de Départ : Faites glisser le curseur pour choisir la quantité de mana que vous aurez au commencement du jeu. (Défaut : 0)
-* Mana Maximum : Faites glisser le curseur pour choisir la quantité de mana Maximum que vous pouvez avoir. (Défaut : 10)
-* 	Points de vie : Choisissez le nombre de points de vie en début de partie. (Défaut : 50)
-* 	Nombres de cartes Max dans le Deck : Choisissez le nombre de cartes dans votre Deck au début de la partie. (Défaut : 50)
-* 	Nombre de cartes limites en main : Choisissez le nombre de cartes limite que vous pouvez avoir en main. (Défaut : 10)
-* 	Places sur le plateau : Choisissez le nombre de places que le plateau peut contenir. (Défaut : 10)
-* NB : Si rien n'est choisi, le jeu prendra les valeurs pas défaut.
-* Cliquez sur le bouton Valider pour valider les choix et passer à la création de Deck
-
-                      2-	Construction d’un Deck
-
-![](https://github.com/projetEphec1/projet-java/blob/joel/fig3.png)
- 
-Mettre une carte dans le Deck :
-•	Sélectionner une ligne dans le tableau de gauche, puis appuyez sur le bouton Mettre dans le Deck pour mettre la carte choisie dans le Deck.
-Enlever une carte du Deck :
-•	Sélectionner une ligne dans le tableau de droite, puis appuyez sur le bouton Enlever du Deck pour enlever la carte choisie du Deck.
-
-
-
-Remplissage du Deck
-•	La barre de remplissage vous indique la progression du remplissage du Deck.
-•	Le Deck peut atteindre jusqu’à 100 cartes. Vous pouvez choisir le nombre via le menu de configuration.
-Valider
-•	Valider votre choix à l'aide du bouton Valider
-•	Si vous n'avez pas rempli votre Deck au maximum
-
-
-                                  3- Interface jeux
+                                           1- Interface jeux
  
 ![](https://github.com/projetEphec1/projet-java/blob/joel/fig4.png)
 
