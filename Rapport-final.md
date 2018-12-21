@@ -21,12 +21,13 @@ Dans le souci d’interagir et de mieux collaborer, nous avons opté de le faire
 * 	Répartition des tâches
  Chaque membre s’est vu attribué une tâche précise et éventuellement à travers de multiples rencontres pour faire une mise en commun, nous avons apporté des modifications spécifiques sur chaque travail.
 Ceci dans  le but d’avoir une visibilité plus claire du projet et ainsi maîtriser notre état d’avancement.
-Comme tâche réalisées nous avons établi le diagramme UML, le squelette de nos différentes classes,, des tests unitaires et procéder au développement du jeu.    
+Comme tâche réalisées nous avons établi le diagramme UML, le squelette de nos différentes classes,, des tests unitaires et procéder au développement du jeu. 
+***   
                                          
                            II-	Diagramme UML
-
+***
             ![](https://github.com/projetEphec/Projet-java/blob/master/UML-final.jpg)
-
+***
 
                      Description du Diagramme UML
 
