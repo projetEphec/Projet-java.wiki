@@ -27,7 +27,7 @@ Comme tâche réalisées nous avons établi le diagramme UML, le squelette de no
                               II-	Diagramme UML
 
 
-                     Description du Diagramme UML
+                                    Description du Diagramme UML
 
   ![](https://github.com/projetEphec/Projet-java/blob/master/UML-final.jpg) 
 * Classe Partie  qui contient l'identifiant de chaque joueur et les différents joueurs ainsi que le plateau.
@@ -54,50 +54,11 @@ Comme tâche réalisées nous avons établi le diagramme UML, le squelette de no
 
 
 
-Sélection (1) : 
-•	Champ « Sélectionner le numéro de carte » utilisable pour choisir une créature alliée pour qu’elle frappe.
-•	Champ « Sélectionner le numéro de la carte ciblée » utilisable pour choisir le numéro d’une cible de vos sorts, de vos créatures ou de vos pouvoirs héroïques. (Le numéro du héros adverse est -1)
-Sélection (2) :
-•	Bouton Radio « Frapper avec une carte » lorsque vous voulez attaquer une autre créature avec une de vos créatures sur le plateau.
-•	Bouton Radio « Frapper sur le héros adverse avec une carte » lorsque vous voulez attaquer le héros adverse avec une de vos créatures sur le plateau.
-•	Bouton Radio « Utiliser le pouvoir héroïque » lorsque vous voulez utiliser votre pouvoir héroïque. (N’oubliez pas de spécifier une cible au besoin)
-•	Valider l’action voulue à l’aide du bouton Valider
-Points de vie (3) :
-•	Barre affichant les points de vie restants de chaque joueur, celui qui joue est à gauche et celui qui attend son tour est à droite.
-•	Points de vie >= 30 (vert)
-•	Points de vie >= 10 & < 30 (jaune)
-•	Points de vie < 10 (rouge)
-•	Aucunes interactions possibles avec cet endroit.
-Pouvoirs Héroïques (4) :
-•	Le pouvoir héroïque change aléatoirement chaque tour, il sera affiché dans une case mentionnant son nom, son cout et sa description.
-•	Il est affiché en rouge si vous ne pouvez pas l’utiliser et en vert si vous le pouvez.
-•	Aucunes interactions possibles avec cet endroit.
-Passer le tour (5) :
-•	La seule chose à faire quand vous voulez terminer votre tour, c’est cliquer ici.
+Pour les différentes étapes de connexion sont les suivantes.
+premièrement,il faut activer la connexion au serveur,ce qui permettra par la suite aux différents joueurs de s'y connecté.
+le premier client une fois connecté se verra affecté une vue et idem pour le second joueur.
+parallèlement, il est possible de voir ce qui passe au niveau des différentes consoles.
 
-
-
-
-Le tableau « Main » (6) :
-•	Les cartes que vous avez dans votre main sont affichées dans ce tableau.
-•	Pour jouer une carte de votre main, cliquez sur la ligne de la carte correspondante, et la carte sera immédiatement jouée.
-•	Les cartes affichées en bleu sont jouables. Les autres sont trop chères pour vous !
-•	La jauge au-dessus du tableau indique le remplissage de votre main, faites attention à ne pas arriver à une main trop remplie, car sinon, vous perdrez toutes les cartes que vous piocherez.
-Le tableau « Deck » (7) :
-•	Les cartes que vous avez dans votre Deck sont affichées dans ce tableau.
-•	Les cartes ont différentes couleurs en fonction du type de celle-ci. 
-•	Aucunes interactions possibles avec cet endroit.
-Le tableau « Plateau allié » (8) :
-•	Les cartes que vous avez sur votre plateau sont affichées dans ce tableau
-•	Les créatures en rouges ne peuvent pas frapper, celles en vertes le peuvent. 
-•	Vous pouvez cliquer sur une ligne d’une carte pour la mettre automatiquement dans le champ « sélectionner le numéro de carte » Voir (1).
-Le tableau « Plateau ennemi » (9) :
-•	Les cartes que l’autre joueur possède sur son plateau sont affichées dans ce tableau
-•	Pas de couleurs spécifiques.
-•	Vous pouvez cliquer sur une ligne d’une carte pour la mettre automatiquement dans le champ « sélectionner le numéro de carte cible » Voir (1).
-La barre de Mana (10) :
-•	Barre indiquant votre mana.
-•	Aucunes interactions possibles avec cet endroit.
 
 
                                              IV-	Code java
