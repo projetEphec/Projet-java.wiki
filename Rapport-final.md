@@ -46,7 +46,10 @@ Comme tâche réalisées nous avons établi le diagramme UML, le squelette de no
 
                                            1- Interface du jeux
  
-![](https://github.com/projetEphec1/projet-java/blob/joel/fig4.png)
+![] https://github.com/projetEphec/Projet-java/blob/joel/imageDamier.PNG 
+![] https://github.com/projetEphec/Projet-java/blob/joel/lancementServeur.PNG 
+![] https://github.com/projetEphec/Projet-java/blob/joel/client1.PNG 
+![] https://github.com/projetEphec/Projet-java/blob/joel/client2.PNG
 
 
 
